@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubX SubTool</string>
+    <string name="app_subtitle">SenseVoice-CJK · ถอดเสียงออฟไลน์ + แปลซับ</string>
+
+    <!-- การ์ดโมเดล -->
+    <string name="model_ready">โมเดลพร้อมแล้ว ✓</string>
+    <string name="model_missing">ไม่พบโมเดล — ดาวน์โหลดหรือนำเข้า</string>
+    <string name="btn_download_model">ดาวน์โหลดโมเดล (239 MB)</string>
+    <string name="btn_import_model">นำเข้าจากเครื่อง</string>
+    <string name="model_progress_download">กำลังดาวน์โหลด SenseVoice-CJK (ประมาณ 239 MB)…</string>
+    <string name="model_download_done">ดาวน์โหลดโมเดลเสร็จแล้ว</string>
+    <string name="model_download_failed">ดาวน์โหลดล้มเหลว: %1$s — ลองนำเข้าจากเครื่องแทน</string>
+    <string name="model_import_done">นำเข้าแล้ว: %1$s</string>
+    <string name="model_import_failed">นำเข้าล้มเหลว: %1$s</string>
+    <string name="model_import_only">นำได้เฉพาะ model.int8.onnx หรือ tokens.txt: %1$s</string>
+
+    <!-- การ์ดไฟล์นำเข้า -->
+    <string name="picked_none">ยังไม่ได้เลือกไฟล์</string>
+    <string name="picked_media">เลือกสื่อแล้ว: %1$s</string>
+    <string name="picked_srt">เลือกซับแล้ว: %1$s</string>
+    <string name="btn_pick_media">เลือก MP4 / MP3</string>
+    <string name="btn_pick_srt">เลือก SRT</string>
+
+    <!-- การ์ดพารามิเตอร์ -->
+    <string name="label_source_lang">ภาษาต้นทาง</string>
+    <string name="label_target_lang">ภาษาเป้าหมาย</string>
+    <string name="label_style">สไตล์การแปล</string>
+
+    <string name="lang_auto">ตรวจจับอัตโนมัติ</string>
+    <string name="lang_zh">จีน</string>
+    <string name="lang_en">อังกฤษ</string>
+    <string name="lang_ja">ญี่ปุ่น</string>
+    <string name="lang_ko">เกาหลี</string>
+    <string name="lang_yue">กวางตุ้ง</string>
+    <string name="lang_th">ไทย</string>
+
+    <string name="style_formal">ทางการ / เขียน</string>
+    <string name="style_natural">ธรรมชาติ / พูด</string>
+    <string name="style_adult">พูด · ผู้ใหญ่ (18+)</string>
+
+    <!-- การ์ดดำเนินการ -->
+    <string name="btn_start">เริ่ม</string>
+    <string name="btn_export">ส่งออก SRT</string>
+    <string name="btn_cancel">ยกเลิก</string>
+    <string name="stage_idle">ว่าง</string>
+    <string name="stage_done">เสร็จ: %1$d บรรทัด</string>
+    <string name="stage_cancelled">ยกเลิกแล้ว</string>
+    <string name="stage_failed">ล้มเหลว</string>
+
+    <!-- บันทึก -->
+    <string name="hint_log">บันทึก</string>
+    <string name="log_app_start">เริ่ม SubX SubTitle Tool</string>
+    <string name="log_model_dir">โฟลเดอร์โมเดล: %1$s</string>
+    <string name="log_style_tables">ตารางสไตล์: %1$s</string>
+    <string name="log_pick_first">เลือก MP4/MP3 หรือ SRT ก่อน</string>
+    <string name="log_job_running">มีงานกำลังทำงานอยู่แล้ว</string>
+    <string name="log_cancel_requested">ขอยกเลิก…</string>
+    <string name="log_cancelled">ยกเลิกงานแล้ว</string>
+    <string name="log_job_failed">งานล้มเหลว: %1$s</string>
+    <string name="log_no_subtitles">ยังไม่มีซับให้ส่งออก</string>
+    <string name="log_export_cancelled">ยกเลิกการส่งออก</string>
+    <string name="log_exported">ส่งออกแล้ว: %1$s</string>
+    <string name="log_export_failed">ส่งออกล้มเหลว: %1$s</string>
+    <string name="log_srt_original">SRT ต้นฉบับ → %1$s</string>
+    <string name="log_srt_translated">SRT แปลแล้ว → %1$s</string>
+    <string name="log_srt_bilingual">SRT สองภาษา → %1$s</string>
+    <string name="log_mlkit_unavailable">ML Kit ใช้ไม่ได้ — จะลองใช้ HTTP backend ถ้าตั้งค่าไว้</string>
+    <string name="log_prepare_translate">เตรียมแปล</string>
+
+    <string name="menu_translator_settings">เอนจินแปล</string>
+    <string name="log_backend">แบ็กเอนด์แปล: %1$s</string>
+    <string name="log_translator_not_ready">ยังไม่มีแบ็กเอนด์แปลพร้อมใช้ — ตรวจสอบที่ เอนจินแปล</string>
+    <string name="log_timing">เวลาที่ใช้: %1$s\nสัดส่วน: %2$s</string>
+
+    <string name="qwen_title">เอนจินแปล</string>
+    <string name="qwen_subtitle">ใช้เส้นทางเดียว: SenseVoice ถอดเสียงออฟไลน์ แล้ว Qwen แปลโดยอ่านหลายบรรทัดพร้อมกัน สรรพนามและน้ำเสียงไทยจึงต่อเนื่อง</string>
+    <string name="qwen_label_preset">พรีเซ็ต Endpoint</string>
+    <string name="qwen_label_backend">แบ็กเอนด์</string>
+    <string name="qwen_label_model">โมเดล Qwen</string>
+    <string name="qwen_label_key">API key</string>
+    <string name="qwen_hint_key">gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxx</string>
+    <string name="qwen_label_endpoint">Endpoint (แบบ OpenAI)</string>
+    <string name="qwen_hint_endpoint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="qwen_label_ctx">หน้าต่างบริบท (บรรทัดต่อคำขอ)</string>
+    <string name="qwen_label_budget">งบโทเคนอินพุตต่อคำขอ</string>
+    <string name="qwen_hint_budget">2400 — เกินแล้วแบ่งอัตโนมัติ</string>
+    <string name="qwen_status_idle">ยังไม่ได้ทดสอบ</string>
+    <string name="qwen_btn_test">ทดสอบการเชื่อมต่อ</string>
+    <string name="qwen_btn_save">บันทึก</string>
+
+    <string name="mime_srt">application/x-subrip</string>
+</resources>

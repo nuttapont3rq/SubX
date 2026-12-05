@@ -1,0 +1,161 @@
+# =====================================================================
+#  SubX SubTitle Tool (.gitignore)
+#  工程 /workspace/subx/subx-subtitle-tool
+#  协作镜像 /data/local/tmp/eta/subx/subx-subtitle-tool  (同一物理目录)
+# =====================================================================
+
+# ---------------------------------------------------------------- Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+.gradletasknamecache
+app/build/
+app/release/
+app/debug/
+
+# ------------------------------------------------------------ AGP / AAPT
+output.json
+output-metadata.json
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+captures/
+.externalNativeBuild/
+.cxx/
+.cache/
+.kotlin/
+kotlin-errors.log
+
+# ------------------------------------------------------------------- IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+
+# ---------------------------------------------------------- 本机路径配置
+local.properties
+keystore.properties
+signing.properties
+secrets.properties
+
+# --------------------------------------------------------- 签名/凭据材料
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.bks
+
+# --------------------------------------------- 大体积二进制（脚本拉取）
+# libs/sherpa-onnx-2.0.3.aar  ≈ 52 MB   -> scripts/fetch_deps.sh
+# 模型 model.int8.onnx        ≈ 239 MB  -> scripts/fetch_deps.sh
+libs/*.aar
+libs/*.jar
+!libs/.gitkeep
+assets/models/*.onnx
+app/src/main/assets/models/*.onnx
+models/
+deps/
+snapshots/
+
+# ---------------------------------------------------- 媒体素材/测试输入
+*.mp3
+*.mp4
+*.mkv
+*.m4a
+*.wav
+*.flac
+*.opus
+*.aac
+*.webm
+
+# --------------------------------------------------------- 产出与交付包
+*.zip
+*.zip.md5
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+dist/
+out/
+backups/
+release/
+
+# ------------------------------------------------------------ 运行期文件
+*.log
+logcat*.txt
+crash*.txt
+*.pid
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+*.hprof.*
+
+# ----------------------------------------------------------------- 系统
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# --------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+mypy_cache/
+.ruff_cache/
+
+# -------------------------------------------------------------- Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ------------------------------------------------------- 调试/临时草稿
+scratch/
+tmp/
+*.draft.md
+*_local.md
+
+# ------------------------------------------------- 本轮新增：日志与取证残留
+subx_full.log
+subx_run*.log
+subx_diag.txt
+*.threadtime
+logcat/
+
+# ------------------------------------------- 本轮新增：备份/快照/交付目录
+latest/
+SuXrepo/
+snapshot_*.tar.gz
+*-apk.zip
+*-deps.zip
+*.zip.md5
+
+# --------------------------------------- 本轮新增：Android 侧注入的调试配置
+subx_prefs.xml
+*.bak.[0-9]*
+
+# -------------------------------------------------- 本轮新增：截图与录音
+*.png
+*.jpg
+*.jpeg
+!app/src/main/res/**/*.png
+!app/src/main/res/**/*.jpg
+!app/src/main/res/**/*.webp
+

@@ -1,0 +1,5 @@
+-keep class com.k2fsa.sherpa.onnx.** { *; }
+-keep class com.google.mlkit.** { *; }
+-keep class com.google.android.gms.** { *; }
+-dontwarn com.k2fsa.sherpa.onnx.**
+-dontwarn org.jetbrains.annotations.**

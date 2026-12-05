@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SubtitleTool" parent="Theme.MaterialComponents.Light.NoActionBar" tools:ignore="NewApi">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryVariant">@color/surface2</item>
+        <item name="colorOnPrimary">#FF000000</item>
+        <item name="colorSecondary">@color/accent2</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_dim</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <!-- 让 AppCompatActivity 使用标题栏，语言选择菜单才有落点 -->
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+    </style>
+
+    <!-- 标题栏样式 -->
+    <style name="AppBar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/surface</item>
+        <item name="titleTextColor">@color/text</item>
+    </style>
+
+    <style name="CardBox">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <style name="BtnPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">#FF000000</item>
+    </style>
+
+    <style name="BtnGhost" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/surface2</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+</resources>

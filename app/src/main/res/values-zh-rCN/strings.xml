@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubX SubTool</string>
+    <string name="app_subtitle">SenseVoice-CJK · 离线转写 + 字幕翻译</string>
+
+    <string name="model_ready">模型已就绪 ✓</string>
+    <string name="model_missing">模型缺失 — 下载或导入</string>
+    <string name="btn_download_model">下载模型 (239 MB)</string>
+    <string name="btn_import_model">从本地导入</string>
+    <string name="model_progress_download">正在下载 SenseVoice-CJK（约 239 MB）…</string>
+    <string name="model_download_done">模型下载完成</string>
+    <string name="model_download_failed">下载失败：%1$s — 可改用本地导入</string>
+    <string name="model_import_done">导入完成：%1$s</string>
+    <string name="model_import_failed">导入失败：%1$s</string>
+    <string name="model_import_only">只接受 model.int8.onnx 或 tokens.txt：%1$s</string>
+
+    <string name="picked_none">尚未选择文件</string>
+    <string name="picked_media">已选媒体：%1$s</string>
+    <string name="picked_srt">已选字幕：%1$s</string>
+    <string name="btn_pick_media">选择 MP4 / MP3</string>
+    <string name="btn_pick_srt">选择 SRT</string>
+
+    <string name="label_source_lang">源语言</string>
+    <string name="label_target_lang">目标语言</string>
+    <string name="label_style">译文风格</string>
+
+    <string name="lang_auto">自动检测</string>
+    <string name="lang_zh">中文</string>
+    <string name="lang_en">英语</string>
+    <string name="lang_ja">日语</string>
+    <string name="lang_ko">韩语</string>
+    <string name="lang_yue">粤语</string>
+    <string name="lang_th">泰语</string>
+
+    <string name="style_formal">正式书面</string>
+    <string name="style_natural">自然口语</string>
+    <string name="style_adult">口语 · 成人向 (18+)</string>
+
+    <string name="btn_start">开始</string>
+    <string name="btn_export">导出 SRT</string>
+    <string name="btn_cancel">取消</string>
+    <string name="stage_idle">空闲</string>
+    <string name="stage_done">完成：%1$d 句</string>
+    <string name="stage_cancelled">已取消</string>
+    <string name="stage_failed">失败</string>
+
+    <string name="hint_log">日志</string>
+    <string name="log_app_start">SubX SubTitle Tool 启动</string>
+    <string name="log_model_dir">模型目录：%1$s</string>
+    <string name="log_style_tables">风格表：%1$s</string>
+    <string name="log_pick_first">先选 MP4/MP3 或 SRT</string>
+    <string name="log_job_running">已有任务在跑</string>
+    <string name="log_cancel_requested">请求取消…</string>
+    <string name="log_cancelled">任务取消</string>
+    <string name="log_job_failed">任务失败：%1$s</string>
+    <string name="log_no_subtitles">没有可导出的字幕</string>
+    <string name="log_export_cancelled">取消导出</string>
+    <string name="log_exported">已导出：%1$s</string>
+    <string name="log_export_failed">导出失败：%1$s</string>
+    <string name="log_srt_original">原文 SRT → %1$s</string>
+    <string name="log_srt_translated">译文 SRT → %1$s</string>
+    <string name="log_srt_bilingual">双语 SRT → %1$s</string>
+    <string name="log_mlkit_unavailable">ML Kit 不可用 — 将尝试 HTTP 后端（若已配置）</string>
+    <string name="log_prepare_translate">准备翻译</string>
+
+    <string name="menu_translator_settings">翻译引擎</string>
+    <string name="log_backend">翻译后端：%1$s</string>
+    <string name="log_translator_not_ready">没有可用的翻译后端 — 请到「翻译引擎」检查</string>
+    <string name="log_timing">耗时：%1$s\n占比：%2$s</string>
+
+    <string name="qwen_title">翻译引擎</string>
+    <string name="qwen_subtitle">只用一条链路：SenseVoice 离线转写，再由 Qwen 读取多行上下文翻译，泰语人称与语气更连贯。</string>
+    <string name="qwen_label_preset">端点预设</string>
+    <string name="qwen_label_backend">后端</string>
+    <string name="qwen_label_model">Qwen 模型</string>
+    <string name="qwen_label_key">API Key</string>
+    <string name="qwen_hint_key">gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxx</string>
+    <string name="qwen_label_endpoint">端点（OpenAI 兼容）</string>
+    <string name="qwen_hint_endpoint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="qwen_label_ctx">上下文窗口（每次请求行数）</string>
+    <string name="qwen_label_budget">单次请求输入 token 预算</string>
+    <string name="qwen_hint_budget">2400 — 超出时自动分批</string>
+    <string name="qwen_status_idle">尚未测试</string>
+    <string name="qwen_btn_test">测试连接</string>
+    <string name="qwen_btn_save">保存</string>
+
+    <string name="mime_srt">application/x-subrip</string>
+</resources>
