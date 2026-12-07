@@ -1,8 +1,4 @@
-// Root build script — SubX Subtitle Tool
 plugins {
-    id("com.android.application") version "8.5.2" apply false
-}
-
-tasks.register("clean", Delete::class) {
-    delete(rootProject.layout.buildDirectory)
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
 }

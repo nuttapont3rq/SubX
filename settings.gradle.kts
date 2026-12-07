@@ -2,7 +2,7 @@ pluginManagement {
     repositories {
         google()
         mavenCentral()
-        maven("https://dl.google.com/dl/android/maven2")
+        gradlePluginPortal()
     }
 }
 
@@ -11,9 +11,8 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven("https://dl.google.com/dl/android/maven2")
     }
 }
 
-rootProject.name = "subx-subtitle-tool"
+rootProject.name = "SubX"
 include(":app")

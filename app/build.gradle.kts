@@ -1,5 +1,6 @@
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -10,18 +11,18 @@ android {
         applicationId = "com.subx.subtitletool"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "2.0.0"
+
         ndk {
-            // SenseVoice + ONNX Runtime 只需要 arm64（模拟器/旧机可自行加 abiFilters）
             abiFilters += listOf("arm64-v8a")
         }
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
-            isShrinkResources = false
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -37,28 +38,31 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+
     packaging {
-        resources {
-            excludes += "/META-INF/{AL2.0,LGPL2.1,LGPL3.0,NOTICE.txt,DEPENDENCIES}"
-        }
         jniLibs {
-            useLegacyPackaging = false
+            useLegacyPackaging = true
         }
     }
-
-    aaptOptions {
-        noCompress("onnx", "txt", "json")
-    }
-
 }
 
 dependencies {
-    // sherpa-onnx 2.0.3 AAR 里的 Java 类由 Kotlin 编译，运行时必须有 kotlin-stdlib
-    implementation("org.jetbrains.kotlin:kotlin-stdlib:1.9.24")
     implementation(fileTree(mapOf("dir" to "$rootDir/libs", "include" to listOf("*.aar", "*.jar"))))
-    implementation("com.google.mlkit:translate:17.0.3")
-    implementation("androidx.core:core:1.12.0")
-    implementation("androidx.appcompat:appcompat:1.6.1")
-    implementation("com.google.android.material:material:1.11.0")
-    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.google.material)
+    implementation(libs.androidx.activity.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.ktx)
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.recyclerview)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.okhttp)
 }
