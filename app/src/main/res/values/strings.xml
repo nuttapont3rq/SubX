@@ -1,97 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 默认语言 = English（base locale）。新增语言只需加 values-xx/strings.xml -->
 <resources>
-    <string name="app_name">SubX SubTool</string>
-    <string name="app_subtitle">SenseVoice-CJK · Offline ASR + Subtitle Translator</string>
+    <string name="app_name">SubX Studio</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_engine_settings">Engine</string>
+    <string name="engine_settings_title">Translation Engine</string>
+    <string name="notif_channel_name">Subtitle Processing</string>
 
-    <!-- 模型卡片 -->
-    <string name="model_ready">Model ready ✓</string>
-    <string name="model_missing">Model missing — download or import</string>
-    <string name="btn_download_model">Download model (239 MB)</string>
-    <string name="btn_import_model">Import from device</string>
-    <string name="model_progress_download">Downloading SenseVoice-CJK (about 239 MB)…</string>
-    <string name="model_download_done">Model download complete</string>
-    <string name="model_download_failed">Download failed: %1$s — try importing from device instead</string>
-    <string name="model_import_done">Imported: %1$s</string>
-    <string name="model_import_failed">Import failed: %1$s</string>
-    <string name="model_import_only">Only model.int8.onnx or tokens.txt can be imported: %1$s</string>
-
-    <!-- 输入卡片 -->
-    <string name="picked_none">No file selected</string>
-    <string name="picked_media">Media selected: %1$s</string>
-    <string name="picked_srt">Subtitle selected: %1$s</string>
-    <string name="btn_pick_media">Pick MP4 / MP3</string>
-    <string name="btn_pick_srt">Pick SRT</string>
-
-    <!-- 参数卡片 -->
-    <string name="label_source_lang">Source language</string>
-    <string name="label_target_lang">Target language</string>
-    <string name="label_style">Translation style</string>
-
-    <string name="lang_auto">Auto-detect</string>
-    <string name="lang_zh">Chinese</string>
+    <string name="lang_dialog_title">App Language</string>
+    <string name="lang_system">System Default</string>
     <string name="lang_en">English</string>
-    <string name="lang_ja">Japanese</string>
-    <string name="lang_ko">Korean</string>
-    <string name="lang_yue">Cantonese</string>
-    <string name="lang_th">Thai</string>
+    <string name="lang_th">ไทย (Thai)</string>
+    <string name="lang_zh">简体中文 (Chinese)</string>
 
-    <string name="style_formal">Formal / written</string>
-    <string name="style_natural">Natural / spoken</string>
-    <string name="style_adult">Spoken · Adult (18+)</string>
+    <string name="section_media">1. Source Media</string>
+    <string name="btn_pick_media">Pick Video / Audio</string>
+    <string name="media_none">No media selected</string>
 
-    <!-- 执行卡片 -->
-    <string name="btn_start">Start</string>
-    <string name="btn_export">Export SRT</string>
-    <string name="btn_cancel">Cancel</string>
-    <string name="stage_idle">idle</string>
-    <string name="stage_done">Done: %1$d lines</string>
-    <string name="stage_cancelled">Cancelled</string>
-    <string name="stage_failed">Failed</string>
+    <string name="section_model">2. Offline ASR Model (SenseVoice)</string>
+    <string name="model_ready">Model Ready</string>
+    <string name="model_missing">Model Not Found — Import model.onnx &amp; tokens.txt</string>
+    <string name="btn_import_model">Import model.onnx</string>
+    <string name="btn_import_tokens">Import tokens.txt</string>
 
-    <!-- 日志 -->
-    <string name="hint_log">Log</string>
-    <string name="log_app_start">SubX SubTitle Tool started</string>
-    <string name="log_model_dir">Model directory: %1$s</string>
-    <string name="log_style_tables">Style tables: %1$s</string>
-    <string name="log_pick_first">Pick an MP4/MP3 or an SRT first</string>
-    <string name="log_job_running">A job is already running</string>
-    <string name="log_cancel_requested">Cancel requested…</string>
-    <string name="log_cancelled">Job cancelled</string>
-    <string name="log_job_failed">Job failed: %1$s</string>
-    <string name="log_no_subtitles">Nothing to export yet</string>
-    <string name="log_export_cancelled">Export cancelled</string>
-    <string name="log_exported">Exported: %1$s</string>
-    <string name="log_export_failed">Export failed: %1$s</string>
-    <string name="log_srt_original">Original SRT → %1$s</string>
-    <string name="log_srt_translated">Translated SRT → %1$s</string>
-    <string name="log_srt_bilingual">Bilingual SRT → %1$s</string>
-    <string name="log_mlkit_unavailable">ML Kit unavailable — trying HTTP backend if configured</string>
-    <string name="log_prepare_translate">Preparing translation</string>
+    <string name="section_options">3. Subtitle Options</string>
+    <string name="mode_translated_only">Thai Only</string>
+    <string name="mode_bilingual_orig_top">Original + Thai</string>
+    <string name="mode_bilingual_th_top">Thai + Original</string>
+    <string name="style_standard">Standard</string>
+    <string name="style_casual">Conversational</string>
+    <string name="style_natural">Natural Drama</string>
 
-    <!-- 翻译后端 -->
-    <string name="menu_translator_settings">Translator engine</string>
-    <string name="log_backend">Translation backend: %1$s</string>
-    <string name="log_translator_not_ready">No translation backend is ready — check Translator engine settings</string>
-    <string name="log_timing">Timing: %1$s\nShare: %2$s</string>
+    <string name="btn_start_job">Generate Subtitles</string>
+    <string name="btn_cancel_job">Cancel</string>
+    <string name="btn_export_srt">Export SRT</string>
+    <string name="section_preview">Live Cue Preview</string>
+    <string name="status_idle">Idle — Ready to start</string>
+    <string name="status_done">Done — %1$d cues generated</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_error">Error: %1$s</string>
+    <string name="toast_saved">Saved SRT successfully</string>
+    <string name="toast_no_cues">No subtitles to export yet</string>
+    <string name="toast_pick_media_first">Please select a video or audio file first</string>
+    <string name="toast_model_missing">Please import model.onnx and tokens.txt first</string>
+    <string name="toast_imported">Imported %1$s</string>
 
-    <!-- Qwen 设置页 -->
-    <string name="qwen_title">Translator engine</string>
-    <string name="qwen_subtitle">One chain only: SenseVoice does offline ASR, Qwen translates with a window of neighbouring lines so Thai pronouns and tone stay consistent.</string>
-    <string name="qwen_label_preset">Endpoint preset</string>
-    <string name="qwen_label_backend">Backend</string>
-    <string name="qwen_label_model">Qwen model</string>
-    <string name="qwen_label_key">API key</string>
-    <string name="qwen_hint_key">gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxx</string>
-    <string name="qwen_label_endpoint">Endpoint (OpenAI-compatible)</string>
-    <string name="qwen_hint_endpoint">https://api.groq.com/openai/v1/chat/completions</string>
-    <string name="qwen_label_ctx">Context window (lines per request)</string>
-    <string name="qwen_label_budget">Input token budget per request</string>
-    <string name="qwen_hint_budget">2400 — auto-split when exceeded</string>
-    <string name="qwen_status_idle">Not tested yet</string>
-    <string name="qwen_btn_test">Test connection</string>
-    <string name="qwen_btn_save">Save</string>
-
-    <!-- 字幕文件类型描述 -->
-    <string name="mime_srt">application/x-subrip</string>
+    <string name="label_provider">Provider Preset</string>
+    <string name="label_endpoint">API Base URL</string>
+    <string name="label_api_key">API Key</string>
+    <string name="label_model_name">Model ID</string>
+    <string name="label_context_window">Context Window (lines)</string>
+    <string name="btn_test_connection">Test Connection</string>
+    <string name="btn_save_settings">Save Settings</string>
+    <string name="test_running">Testing connection…</string>
+    <string name="test_success">Connected OK (%1$dms): %2$s</string>
+    <string name="test_failed">Connection failed: %1$s</string>
+    <string name="settings_saved">Engine settings saved</string>
 </resources>
